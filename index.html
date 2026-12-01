@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#242424">
+  <meta name="description" content="TAPOLV — smart NFC products for businesses. Tap. Connect. Go.">
+  <title>TAPOLV — Tap. Connect. Go.</title>
+  <link rel="icon" href="assets/tapolv-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body class="intro-locked light">
+<div class="tapolv-intro" id="tapolvIntro" role="dialog" aria-modal="true" aria-label="TAPOLV brand intro">
+  <div class="intro-grid"></div>
+  <div class="cinema-stars" aria-hidden="true"></div>
+  <div class="cinema-moon" aria-hidden="true"><span></span></div>
+  <div class="cinema-horizon" aria-hidden="true"></div>
+  <div class="intro-orbit intro-orbit-a"><span></span></div>
+  <div class="intro-orbit intro-orbit-b"></div>
+  <div class="intro-stage">
+    <div class="intro-kicker">A NEW WAY TO CONNECT</div>
+    <div class="intro-action-scene">
+      <div class="intro-stars" aria-hidden="true"><i>✦</i><b>✧</b><em>✦</em></div>
+      <div class="intro-mascot-wrap">
+        <img src="assets/tapolv-mascot-transparent.gif" class="intro-mascot" alt="TAPO the raccoon mascot">
+      </div>
+      <div class="intro-impact" aria-hidden="true"></div>
+    </div>
+    <div class="intro-word-art" aria-label="TAPOLV">
+      <div class="intro-word"><span>T</span><span>A</span><span>P</span><span>O</span><span>L</span><span>V</span></div>
+      <div class="intro-word-underline"></div>
+    </div>
+    <p class="intro-tagline">SMART CONNECTIONS. SIMPLE SOLUTIONS.</p>
+    <p class="intro-subline">TAP. CONNECT. GO.</p>
+    <button id="enterTapolv" class="intro-enter" type="button"><span>GO</span><b aria-hidden="true">↗</b></button>
+    <p class="intro-enter-hint">ENTER THE TAPOLV UNIVERSE</p>
+  </div>
+  <div class="intro-bottom"><span></span>MADE TO CONNECT<span></span></div>
+  <div class="intro-controls">
+    <button id="introSound" class="intro-control" type="button" aria-pressed="false">♫ TAP FOR SOUND</button>
+  </div>
+  <div class="intro-progress"><span></span></div>
+</div>
+
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header glass">
+    <a class="brand" href="#home" aria-label="Tapolv home"><img src="assets/tapolv-logo.png" alt="Tapolv raccoon logo"><span>TAPOLV</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#home" data-tab="home" class="active">Home</a><a href="#products" data-tab="products">Products</a><a href="#how" data-tab="how">How it works</a><a href="#order" data-tab="order">Order / Cart</a><a href="#about" data-tab="about">Our story</a><a href="#contact" data-tab="contact">Contact</a>
+    </nav>
+    <div class="header-actions"><button class="theme-toggle glass-button" id="themeToggle" aria-label="Toggle light and dark theme"><span id="themeIcon">☾</span></button><a class="button button-small" href="#products" data-tab="products">Explore <span>↗</span></a><a class="button button-small cart-shortcut" href="#order" data-tab="order">Cart <span id="cartCount">0</span></a><button class="menu-toggle glass-button" id="menuToggle" aria-label="Open menu">☰</button></div>
+  </header>
+  <nav class="mobile-nav glass" id="mobileNav"><a href="#home" data-tab="home" class="active">Home</a><a href="#products" data-tab="products">Products</a><a href="#how" data-tab="how">How it works</a><a href="#order" data-tab="order">Order / Cart</a><a href="#about" data-tab="about">Our story</a><a href="#contact" data-tab="contact">Contact</a></nav>
+  <nav class="journey-nav section-wrap" aria-label="TAPOLV journey">
+    <span class="journey-label">EXPLORE TAPOLV</span>
+    <a href="#home" data-tab="home" class="active">01 <b>Home</b></a><i>›</i>
+    <a href="#products" data-tab="products">02 <b>Our products</b></a><i>›</i>
+    <a href="#how" data-tab="how">03 <b>How it works</b></a><i>›</i>
+    <a href="#about" data-tab="about">04 <b>Our story</b></a>
+  </nav>
+
+  <main id="home">
+    <section class="hero section-wrap tab-page active" data-page="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> A smarter way to connect</div>
+        <h1>One tap.<br><span>More possibilities.</span></h1>
+        <p class="hero-lede">Meet a simpler way to share, connect and make every introduction count.</p>
+        <div class="hero-actions"><a class="button" href="#products">Discover Tapolv <span>↗</span></a><a class="text-link" href="#how">See how it works <span>↓</span></a></div>
+        <div class="launch-strip glass"><span class="launch-dot"></span><div><strong>WE'RE NOW AVAILABLE</strong><small>Explore the TAPOLV collection · Orders open</small></div></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-card glass">
+          <div class="card-top"><span class="tiny-label">THE TAPOLV WORLD</span><span class="status-pill">AVAILABLE NOW</span></div>
+          <img class="hero-raccoon" src="assets/tapolv-mascot.gif" alt="The Tapolv raccoon mascot">
+          <div class="hero-wordmark">TAPOLV</div><div class="hero-tagline">TAP. CONNECT. GO.</div>
+          <div class="card-bottom"><span>Thoughtfully connected.</span><span>✳</span></div>
+        </div>
+        <div class="doodle doodle-nfc glass">⌁<small>NFC</small></div>
+        <div class="doodle doodle-star">✳</div><div class="doodle doodle-dot glass">tap<br><b>↗</b></div>
+        <button class="mascot-secret" id="mascotSecret" aria-label="Discover a raccoon surprise">🦝</button>
+      </div>
+      <div class="hero-bottom-note"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 05</span></div>
+    </section>
+
+
+
+    <section class="home-universe section-wrap tab-page" data-page="home" aria-label="The TAPOLV universe">
+      <div class="universe-heading"><div class="section-kicker">A LITTLE WORLD OF CONNECTIONS</div><h2>Made to make<br><span>connections move.</span></h2><p>One small tap can open up a whole new way to connect. Explore the ideas orbiting around TAPOLV.</p></div>
+      <div class="universe-stage glass" aria-label="Animated TAPOLV product orbit illustration">
+        <div class="universe-grid"></div><div class="universe-orbit orbit-one"><span class="orbit-product product-dot">DOT</span></div>
+        <div class="universe-orbit orbit-two"><span class="orbit-product product-card">CARD</span></div>
+        <div class="universe-orbit orbit-three"><span class="orbit-product product-key">KEY</span></div>
+        <div class="universe-core"><img src="assets/tapolv-mascot-transparent.gif" alt="TAPO the raccoon mascot"><b>TAPOLV</b><small>SMART CONNECTIONS</small></div>
+        <span class="universe-code code-a">NFC / 13.56 MHz</span><span class="universe-code code-b">TAP → CONNECT → GO</span><span class="universe-star star-a">✳</span><span class="universe-star star-b">✦</span>
+      </div>
+      <div class="home-feature-row"><article class="glass"><span>01</span><h3>Thoughtful tech</h3><p>Simple experiences built around useful everyday connections.</p></article><article class="glass"><span>02</span><h3>Made for people</h3><p>Designed to help creators, shops and businesses share with ease.</p></article><article class="glass"><span>03</span><h3>Always evolving</h3><p>New ideas, prototypes and smarter ways to connect are in motion.</p></article></div>
+      <div class="home-next"><span>YOUR NEXT STOP</span><a class="button" href="#products" data-tab="products">Explore our products <b>↗</b></a></div>
+    </section>
+
+    <section class="section-wrap products-section tab-page" data-page="products" id="products">
+      <div class="section-heading"><div><div class="section-kicker">MEET THE COLLECTION</div><h2>Small things.<br><span>Smart connections.</span></h2></div><p>Explore the TAPOLV collection: smart NFC products for everyday business connections. Choose a product to add it to your order request.</p></div>
+      <article class="product-feature glass">
+        <div class="product-copy"><span class="product-index">01 / FIRST DROP</span><h3>Tapolv Dot</h3><p>A simple tap-to-connect experience, designed to help businesses make sharing easier.</p><div class="coming-price">PRICE <b>₹349 / PIECE</b></div><div class="variant-picker" data-variant="dot"><span>CHOOSE FINISH</span><div class="variant-swatches"><button type="button" class="variant-swatch active" data-color="white" aria-label="White finish" title="White"></button><button type="button" class="variant-swatch" data-color="black" aria-label="Black finish" title="Black"></button><button type="button" class="variant-swatch" data-color="charcoal" aria-label="Charcoal finish" title="Charcoal"></button></div><small class="variant-name">WHITE</small></div><div class="buy-row"><label class="quantity-label" for="dotQty">QUANTITY</label><div class="quantity-control"><button type="button" id="qtyMinus" aria-label="Decrease quantity">−</button><output id="dotQty">1</output><button type="button" id="qtyPlus" aria-label="Increase quantity">+</button></div></div><button class="button" id="addToCart">Add to order <span>＋</span></button><small class="product-note">Illustrative launch price. Confirm product availability and delivery before payment.</small></div>
+        <div class="product-visual product-photo-stage" data-product-visual="dot" data-color="white"><img class="product-photo" src="assets/product-dot.webp" alt="TAPOLV DOT NFC tokens in white, black and charcoal finishes"></div>
+      </article>
+      <div class="product-collection-grid">
+        <article class="collection-card glass">
+          <div class="collection-art product-photo-stage" data-product-visual="card" data-color="white"><img class="product-photo" src="assets/product-card.webp" alt="TAPOLV NFC business cards in white, black and charcoal finishes"></div>
+          <div class="collection-copy"><span class="product-index">02 / DIGITAL IDENTITY</span><h3>TAPOLV CARD</h3><p>A smart NFC business card concept for sharing your contact or business profile with a simple tap.</p><div class="collection-price">PRICE <b>₹389 / PIECE</b></div><div class="variant-picker" data-variant="card"><span>CHOOSE FINISH</span><div class="variant-swatches"><button type="button" class="variant-swatch active" data-color="white" aria-label="White finish" title="White"></button><button type="button" class="variant-swatch" data-color="black" aria-label="Black finish" title="Black"></button><button type="button" class="variant-swatch" data-color="charcoal" aria-label="Charcoal finish" title="Charcoal"></button></div><small class="variant-name">WHITE</small></div><button class="button collection-add" type="button" data-product="card">Add to order <span>＋</span></button></div>
+        </article>
+        <article class="collection-card glass">
+          <div class="collection-art product-photo-stage" data-product-visual="keychain" data-color="white"><img class="product-photo" src="assets/product-keychain.webp" alt="TAPOLV raccoon NFC keychains in white, black and charcoal finishes"></div>
+          <div class="collection-copy"><span class="product-index">03 / EVERYDAY CONNECT</span><h3>TAPOLV KEYCHAIN</h3><p>A compact NFC keychain concept to carry your smart connection wherever you go.</p><div class="collection-price">PRICE <b>₹299 / PIECE</b></div><div class="variant-picker" data-variant="keychain"><span>CHOOSE FINISH</span><div class="variant-swatches"><button type="button" class="variant-swatch active" data-color="white" aria-label="White finish" title="White"></button><button type="button" class="variant-swatch" data-color="black" aria-label="Black finish" title="Black"></button><button type="button" class="variant-swatch" data-color="charcoal" aria-label="Charcoal finish" title="Charcoal"></button></div><small class="variant-name">WHITE</small></div><button class="button collection-add" type="button" data-product="keychain">Add to order <span>＋</span></button></div>
+        </article>
+        <article class="collection-card glass">
+          <div class="collection-art product-photo-stage" data-product-visual="stand" data-color="white"><img class="product-photo" src="assets/product-stand.webp" alt="TAPOLV NFC review stands in white, charcoal and black finishes"></div>
+          <div class="collection-copy"><span class="product-index">04 / BUSINESS REVIEWS</span><h3>TAPOLV REVIEW STAND</h3><p>A counter display concept that helps customers open your Google review page using NFC or a QR code.</p><div class="collection-price">PRICE <b>₹329 / PIECE</b></div><div class="variant-picker" data-variant="stand"><span>CHOOSE FINISH</span><div class="variant-swatches"><button type="button" class="variant-swatch active" data-color="white" aria-label="White finish" title="White"></button><button type="button" class="variant-swatch" data-color="black" aria-label="Black finish" title="Black"></button><button type="button" class="variant-swatch" data-color="charcoal" aria-label="Charcoal finish" title="Charcoal"></button></div><small class="variant-name">WHITE</small></div><button class="button collection-add" type="button" data-product="stand">Add to order <span>＋</span></button></div>
+        </article>
+      </div>
+      <div class="product-footnote"><span>✳</span> Product visuals are illustrative concepts. NFC functionality, customization, pricing and availability must be confirmed before ordering.</div>
+    </section>
+
+
+    <section class="section-wrap card-studio-section" id="custom-card-studio">
+      <div class="section-heading"><div><div class="section-kicker">MADE AROUND YOUR BRAND</div><h2>Your card. <span>Your identity.</span></h2></div><p>Explore the custom NFC business card from every angle. Rounded corners, one consistent finish on both sides, and a clean mascot back.</p></div>
+      <div class="tapolv-card-studio"><div class="studio-topline"><span>LIVE 3D PREVIEW</span><span>360° · TWO SIDES</span></div><model-viewer id="tapolvCardModel" src="assets/tapolv-custom-card.glb" camera-controls touch-action="pan-y" interaction-prompt="auto" shadow-intensity="1" exposure="1" camera-orbit="0deg 68deg 120mm" min-camera-orbit="auto 10deg auto" max-camera-orbit="auto 170deg auto"></model-viewer><div class="studio-controls"><button class="active" type="button" data-card-side="front">FRONT</button><button type="button" data-card-side="back">BACK · MASCOT</button><button type="button" id="cardReset">RESET</button></div><p>Drag to rotate · Pinch to zoom · Rotate a full 360°</p></div>
+      <a class="button card-order-cta" href="#order" data-tab="order">Order your custom card <span>↗</span></a>
+    </section>
+
+    <section class="section-wrap how-section tab-page" data-page="how" id="how">
+      <div class="section-kicker">NO FUSS. JUST A TAP.</div><div class="section-heading"><h2>How it <span>works.</span></h2><p>Try this small interactive preview to understand the idea behind tap-to-connect.</p></div>
+      <div class="demo-grid">
+        <div class="demo-stage glass"><div class="demo-label">INTERACTIVE NFC PREVIEW</div><div class="phone"><div class="phone-speaker"></div><div class="phone-screen"><div class="phone-status">9:41 <span>●●●</span></div><div class="phone-avatar">T</div><b id="demoName">Your next connection.</b><small id="demoSub">Tap the card to see a sample profile.</small><div class="demo-profile hidden" id="demoProfile"><div class="profile-circle">T</div><strong>Tapolv Demo</strong><span>Smart connections, made simple.</span><span class="profile-action">View profile ↗</span></div></div></div><button class="tap-card" id="tapCard"><span class="tap-waves">)))</span><b>TAPOLV</b><small>DEMO CARD</small><span class="tap-hint">Tap here to try</span></button><div class="demo-caption" id="demoCaption">Press the card to simulate a tap.</div></div>
+        <div class="steps"><div class="step"><span>01</span><div><h3>Bring it close</h3><p>A compatible phone comes near the Tapolv product.</p></div></div><div class="step"><span>02</span><div><h3>Tap to connect</h3><p>The NFC-enabled experience opens on the phone. No app is needed for a basic NFC link.</p></div></div><div class="step"><span>03</span><div><h3>Make it yours</h3><p>Share the page, profile or destination you choose.</p></div></div><p class="demo-disclaimer">This is an on-screen concept demo, not a live NFC scan.</p></div>
+      </div>
+    </section>
+
+
+    <section class="section-wrap order-section tab-page" data-page="order" id="order">
+      <div class="section-heading"><div><div class="section-kicker">YOUR TAPOLV ORDER</div><h2>Ready to <span>connect?</span></h2></div><p>Add products from the collection and send your order request directly to our WhatsApp.</p></div>
+      <div class="order-layout">
+        <div class="cart-panel glass">
+          <div class="cart-heading"><h3>Your cart</h3><span id="cartSummaryCount">0 items</span></div>
+          <div id="cartItems" class="cart-items"><p class="empty-cart">Your cart is waiting for its first tap. 🦝</p></div>
+          <div class="cart-total"><span>Subtotal</span><strong id="cartTotal">₹0</strong></div>
+          <small class="cart-note">Shipping, if applicable, will be confirmed on WhatsApp. No online payment is collected on this website.</small>
+        </div>
+        <form class="order-form glass" id="orderForm">
+          <h3>Order details</h3>
+          <label for="customerName">Your name</label><input id="customerName" name="name" autocomplete="name" required maxlength="70" placeholder="Enter your name">
+          <label for="customerPhone">Phone number</label><input id="customerPhone" name="phone" inputmode="tel" autocomplete="tel" required pattern="[+]?[0-9 ()-]{10,16}" placeholder="+91 98765 43210">
+          <label for="customerBusiness">Business / shop name <span>(optional)</span></label><input id="customerBusiness" name="business" maxlength="80" placeholder="Your business name">
+          <label for="customerCity">City / delivery location</label><input id="customerCity" name="city" autocomplete="address-level2" required maxlength="100" placeholder="City, state">
+          <label for="orderNotes">Customization / notes <span>(optional)</span></label><textarea id="orderNotes" name="notes" rows="3" maxlength="500" placeholder="Share the link you want your NFC product to open, or any questions."></textarea>
+          <button class="button order-submit" type="submit">Send order on WhatsApp <span>↗</span></button>
+          <small class="order-disclaimer">This sends an order request, not a confirmed purchase. We’ll confirm availability, customization, delivery charges and payment details with you.</small>
+        </form>
+      </div>
+    </section>
+    <section class="section-wrap about-section tab-page" data-page="about" id="about">
+      <div class="founder-intro"><div class="section-kicker">THE PERSON BEHIND THE IDEA</div><h2>Curiosity built<br>this <span>connection.</span></h2><p>TAPOLV is a young idea shaped by creativity, technology and the belief that useful things should feel simple.</p></div>
+      <div class="founder-card glass">
+        <div class="founder-visual">
+          <div class="founder-halo"></div><div class="saturn-ring ring-one"></div><div class="saturn-ring ring-two"></div><div class="saturn-ring ring-three"></div>
+          <div class="founder-portrait-wrap"><img src="assets/lovedeep-founder.png" alt="Illustrated portrait of TAPOLV founder Lovedeep Mehra" class="founder-portrait"></div>
+          <div class="founder-orbit orbit-products"><span class="orbit-token token-dot">DOT</span><span class="orbit-token token-card">CARD</span><span class="orbit-token token-nfc">NFC</span></div>
+          <div class="founder-tapo"><img src="assets/tapolv-mascot-transparent.gif" alt="TAPO the TAPOLV raccoon mascot"><span>THE IDEAS SIDEKICK</span></div>
+          <span class="founder-code code-left">010101<br>NFC_LINK</span><span class="founder-code code-right">BUILD / TEST<br>REPEAT_</span>
+        </div>
+        <div class="founder-copy"><div class="founder-tag">FOUNDER · TAPOLV</div><h2>Lovedeep<br><span>Mehra.</span></h2><p class="founder-lead">Creator. Developer. Editor. Always exploring what technology can make easier.</p><p>I'm Lovedeep, the person building TAPOLV. I enjoy bringing ideas to life through design, coding, video and experimentation. TAPOLV started with a simple curiosity about NFC and how a small tap could make sharing information feel more natural.</p><p>This is a work in progress, built one prototype and one improvement at a time. The goal is to create thoughtful tools that help people and businesses connect more easily.</p><div class="founder-values"><span>CREATIVITY</span><span>TECHNOLOGY</span><span>EXPERIMENTATION</span></div><a class="button" href="https://www.instagram.com/tapolvindia/" target="_blank" rel="noopener">Follow the build <b>↗</b></a></div>
+      </div>
+      <div class="story-bottom"><img src="assets/tapolv-mascot-transparent.gif" alt="TAPO mascot"><div><b>And this is TAPO.</b><p>Our curious raccoon mascot, always orbiting the next idea.</p></div><a class="text-link" href="#products" data-tab="products">Meet the products ↗</a></div>
+    </section>
+
+    <section class="section-wrap contact-section tab-page" data-page="contact" id="contact"><div class="contact-panel glass"><div><div class="section-kicker">STAY IN THE LOOP</div><h2>Curious? <span>Let’s connect.</span></h2><p>Follow the build-up or reach out for business enquiries.</p></div><div class="contact-actions"><a class="button" href="https://www.instagram.com/tapolvindia/" target="_blank" rel="noopener">Instagram <span>↗</span></a><a class="button button-outline" href="https://wa.me/918847374712" target="_blank" rel="noopener">WhatsApp <span>↗</span></a><small>WhatsApp: <a class="contact-number" href="tel:+918847374712">+91 88473 74712</a></small></div></div></section>
+  </main>
+
+  <footer class="footer section-wrap"><a class="footer-brand" href="#home"><img src="assets/tapolv-logo.png" alt=""><b>TAPOLV</b></a><span>Tap. Connect. Go.</span><span>© 2026 TAPOLV. Made for better connections.</span></footer>
+  <div class="toast glass" id="toast" role="status" aria-live="polite">A little raccoon says: stay curious. 🦝</div>
+  <script src="script.js"></script>
+</body>
+</html>
